@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocaine Awareness – Help & Resources</title>
+
+  <!-- Frameworks -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Shared advanced styles -->
+  <style>
+    :root {
+      --primary: #d62828;
+      --accent-blue: #4ea8de;
+      --accent-green: #52b788;
+      --accent-yellow: #ffd166;
+      --dark-bg: #0d0d0d;
+      --glass-bg: rgba(255, 255, 255, 0.12);
+      --glass-border: rgba(255, 255, 255, 0.25);
+      --text-light: #f5f5f5;
+      --muted: #b0b0b0;
+      --transition: 0.35s ease;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #222 0, #050505 55%, #000 100%);
+      color: var(--text-light);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      backdrop-filter: blur(14px);
+      background: var(--glass-bg);
+      border-bottom: 1px solid var(--glass-border);
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      background: rgba(0, 0, 0, 0.85);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .nav-link {
+      color: var(--muted);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--text-light);
+      transform: translateY(-1px);
+    }
+
+    .nav-link.active {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    main {
+      padding-top: 6rem;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px);
+      border-radius: 1.1rem;
+      color: var(--text-light);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.75);
+    }
+
+    .card-img-top {
+      max-height: 210px;
+      object-fit: cover;
+    }
+
+    /* Parallax */
+    .parallax-section {
+      position: relative;
+      margin-top: 4rem;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      min-height: 50vh;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+    }
+
+    .parallax-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('images/parallax-help.jpg'); /* Replace with your image */
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.2);
+      filter: brightness(0.45);
+      animation: drift 22s linear infinite alternate;
+    }
+
+    @keyframes drift {
+      from { transform: scale(1.2) translateY(-18px); }
+      to   { transform: scale(1.2) translateY(18px); }
+    }
+
+    .parallax-content {
+      position: relative;
+      z-index: 2;
+      padding: 3rem 2rem;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 0 18px rgba(0, 0, 0, 0.9);
+    }
+
+    footer {
+      padding: 1.6rem 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      margin-top: 3rem;
+    }
+
+    footer p {
+      color: var(--muted);
+    }
+
+    .icon {
+      font-size: 1.4rem;
+      margin-left: 0.6rem;
+      color: var(--muted);
+      transition: var(--transition);
+    }
+
+    .icon:hover {
+      color: var(--primary);
+      transform: translateY(-2px) scale(1.15);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html">Cocaine Awareness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Overview</a></li>
+          <li class="nav-item"><a class="nav-link" href="effects.html">Effects</a></li>
+          <li class="nav-item"><a class="nav-link" href="statistics.html">Statistics</a></li>
+          <li class="nav-item"><a class="nav-link active" href="help.html">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <div class="container">
+
+      <h1 class="fw-bold mb-3" data-aos="fade-up">Help & Resources</h1>
+      <p class="text-muted mb-4" data-aos="fade-up" data-aos-delay="100">
+        Asking for help is a sign of strength. No one has to face addiction alone.
+      </p>
+
+      <!-- Help Cards -->
+      <div class="row g-4">
+
+        <!-- Signs of Addiction -->
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="card h-100">
+            <img src="images/download (11).jpeg" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h4 class="fw-semibold mb-2">
+                <i class="bi bi-eye-fill me-2 text-danger"></i>Signs of Addiction
+              </h4>
+              <ul class="mb-0">
+                <li>Using more often or in larger amounts</li>
+                <li>Cravings or feeling like you “need” cocaine</li>
+                <li>Skipping school, work, or activities</li>
+                <li>Borrowing or stealing money</li>
+                <li>Changes in mood, sleep, or appetite</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- If YOU Need Help -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="card h-100">
+            <img src="images/images (12).jpeg" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h4 class="fw-semibold mb-2">
+                <i class="bi bi-heart-fill me-2 text-primary"></i>If YOU Need Help
+              </h4>
+              <ul class="mb-0">
+                <li>Talk to a trusted adult or counselor</li>
+                <li>Be honest with a doctor or school clinic</li>
+                <li>Reach out to a confidential hotline</li>
+                <li>Ask about treatment programs or support groups</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Help a Friend -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card h-100">
+            <img src="images/images (13).jpeg" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h4 class="fw-semibold mb-2">
+                <i class="bi bi-people-fill me-2 text-success"></i>Help a Friend or Family Member
+              </h4>
+              <ul class="mb-0">
+                <li>Choose a calm time to talk</li>
+                <li>Use “I” statements: “I’m worried about you”</li>
+                <li>Encourage them to talk to a trusted adult</li>
+                <li>Offer to go with them to an appointment</li>
+                <li>If they’re in danger, call 911</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Local Resources -->
+      <h2 class="fw-bold mt-5 mb-3" data-aos="fade-right">Local Resources – Chicago & Illinois</h2>
+
+      <div class="row g-4">
+
+        <!-- Support Group -->
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="card h-100 p-3">
+            <h5 class="fw-semibold mb-2">
+              <i class="bi bi-people me-2 text-primary"></i>Support Group
+            </h5>
+            <p class="mb-0">
+              Narcotics Anonymous (NA) meetings across Chicago offer peer support for people working toward recovery.
+            </p>
+          </div>
+        </div>
+
+        <!-- Hotline -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="card h-100 p-3">
+            <h5 class="fw-semibold mb-2">
+              <i class="bi bi-telephone-fill me-2 text-danger"></i>Hotline
+            </h5>
+            <p class="mb-0">
+              A 24/7 confidential hotline can connect callers to local treatment options and mental‑health support.
+            </p>
+          </div>
+        </div>
+
+        <!-- Treatment Center -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card h-100 p-3">
+            <h5 class="fw-semibold mb-2">
+              <i class="bi bi-hospital-fill me-2 text-success"></i>Treatment Center
+            </h5>
+            <p class="mb-0">
+              Illinois‑based outpatient and inpatient centers offer counseling, medical care, and long‑term recovery support.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Parallax -->
+      <section class="parallax-section mt-5" data-aos="fade-up">
+        <div class="parallax-bg"></div>
+        <div class="parallax-content">
+          <h2 class="fw-bold mb-3">You’re Not Alone</h2>
+          <p>
+            Whether it’s you or someone you care about, help is available. Reaching out is the first step toward healing—and it can change a life.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; 2026 Cocaine Awareness Project</p>
+      <div>
+        <i class="bi bi-life-preserver icon"></i>
+        <i class="bi bi-chat-dots icon"></i>
+        <i class="bi bi-hand-thumbs-up icon"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    window.addEventListener("scroll", () => {
+      const nav = document.querySelector(".navbar");
+      nav.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>

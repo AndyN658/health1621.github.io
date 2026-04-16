@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocaine Awareness – Statistics</title>
+
+  <!-- Frameworks -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Shared advanced styles -->
+  <style>
+    :root {
+      --primary: #d62828;
+      --accent-blue: #4ea8de;
+      --accent-green: #52b788;
+      --accent-yellow: #ffd166;
+      --dark-bg: #0d0d0d;
+      --glass-bg: rgba(255, 255, 255, 0.12);
+      --glass-border: rgba(255, 255, 255, 0.25);
+      --text-light: #f5f5f5;
+      --muted: #b0b0b0;
+      --transition: 0.35s ease;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #222 0, #050505 55%, #000 100%);
+      color: var(--text-light);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      backdrop-filter: blur(14px);
+      background: var(--glass-bg);
+      border-bottom: 1px solid var(--glass-border);
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      background: rgba(0, 0, 0, 0.85);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .nav-link {
+      color: var(--muted);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--text-light);
+      transform: translateY(-1px);
+    }
+
+    .nav-link.active {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    main {
+      padding-top: 6rem;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px);
+      border-radius: 1.1rem;
+      color: var(--text-light);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.75);
+    }
+
+    /* Parallax */
+    .parallax-section {
+      position: relative;
+      margin-top: 4rem;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      min-height: 50vh;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+    }
+
+    .parallax-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('images/parallax-stats.jpg'); /* Replace with your image */
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.2);
+      filter: brightness(0.45);
+      animation: drift 22s linear infinite alternate;
+    }
+
+    @keyframes drift {
+      from { transform: scale(1.2) translateY(-18px); }
+      to   { transform: scale(1.2) translateY(18px); }
+    }
+
+    .parallax-content {
+      position: relative;
+      z-index: 2;
+      padding: 3rem 2rem;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 0 18px rgba(0, 0, 0, 0.9);
+    }
+
+    footer {
+      padding: 1.6rem 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      margin-top: 3rem;
+    }
+
+    footer p {
+      color: var(--muted);
+    }
+
+    .icon {
+      font-size: 1.4rem;
+      margin-left: 0.6rem;
+      color: var(--muted);
+      transition: var(--transition);
+    }
+
+    .icon:hover {
+      color: var(--primary);
+      transform: translateY(-2px) scale(1.15);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html">Cocaine Awareness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Overview</a></li>
+          <li class="nav-item"><a class="nav-link" href="effects.html">Effects</a></li>
+          <li class="nav-item"><a class="nav-link active" href="statistics.html">Statistics</a></li>
+          <li class="nav-item"><a class="nav-link" href="help.html">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <div class="container">
+
+      <h1 class="fw-bold mb-3" data-aos="fade-up">Cocaine Use Statistics</h1>
+      <p class="mb-4" data-aos="fade-up" data-aos-delay="100">
+        These numbers represent real people—students, neighbors, and families. Even small percentages matter.
+      </p>
+
+      <div class="row g-4">
+
+        <!-- Teens -->
+        <div class="col-md-6" data-aos="fade-up">
+          <div class="card h-100 p-3">
+            <h4 class="fw-semibold mb-2">
+              <i class="bi bi-people-fill me-2 text-primary"></i>U.S. Teens
+            </h4>
+            <p>
+              National surveys show that a small percentage of 8th, 10th, and 12th graders report using cocaine
+              in the past year.
+            </p>
+            <p>
+              Even when the percentage looks “low,” each number represents thousands of teens whose health and
+              future are at risk.
+            </p>
+          </div>
+        </div>
+
+        <!-- Adults -->
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+          <div class="card h-100 p-3">
+            <h4 class="fw-semibold mb-2">
+              <i class="bi bi-person-fill me-2 text-danger"></i>U.S. Adults
+            </h4>
+            <p>
+              Millions of people aged 12 and older report using cocaine in the past year, with the highest rates
+              among young adults ages 18–25.
+            </p>
+            <p>
+              Cocaine use contributes to emergency room visits, overdose deaths, and long‑term health problems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Illinois -->
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card h-100 p-3">
+            <h4 class="fw-semibold mb-2">
+              <i class="bi bi-map-fill me-2 text-success"></i>Illinois
+            </h4>
+            <p>
+              State health reports show that cocaine is involved in many drug‑related emergency visits and overdose
+              deaths each year in Illinois.
+            </p>
+            <p>
+              Cocaine is often mixed with other substances like fentanyl, which makes overdose even more dangerous.
+            </p>
+          </div>
+        </div>
+
+        <!-- Chicago -->
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="450">
+          <div class="card h-100 p-3">
+            <h4 class="fw-semibold mb-2">
+              <i class="bi bi-building me-2 text-warning"></i>Chicago
+            </h4>
+            <p>
+              In Chicago, cocaine is frequently found in drug‑related arrests and overdose cases across many
+              neighborhoods.
+            </p>
+            <p>
+              This shows that cocaine is not just a “party drug”—it’s a serious threat to community health and safety.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PARALLAX -->
+      <section class="parallax-section mt-5" data-aos="fade-up">
+        <div class="parallax-bg"></div>
+        <div class="parallax-content">
+          <h2 class="fw-bold mb-3">What the Data Means</h2>
+          <p>
+            When you look at teen, adult, Illinois, and Chicago data together, one message is clear:
+            cocaine use is real and dangerous—but it’s also preventable. Every person who chooses not to use,
+            or who gets help to stop, makes a difference.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; 2026 Cocaine Awareness Project</p>
+      <div>
+        <i class="bi bi-bar-chart icon"></i>
+        <i class="bi bi-geo-alt icon"></i>
+        <i class="bi bi-people icon"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    window.addEventListener("scroll", () => {
+      const nav = document.querySelector(".navbar");
+      nav.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
